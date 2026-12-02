@@ -145,7 +145,7 @@ This project was developed as an academic POS system project to demonstrate prac
 
 ## 👩‍💻 Developer
 
-**Parami Sandarenu**
+**Parami Sandarenu Perera**
 
 ## 📄 License
 
