@@ -126,7 +126,6 @@ POS-System/
 │   ├── UX Design.docx
 │   └── UX Design.pdf
 │
-├── .gitattributes
 └── README.md
 ```
 ## 🖥️ User Interface
