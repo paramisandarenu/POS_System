@@ -89,22 +89,45 @@ The system uses a database to store information such as:
 
 ## 📂 Project Structure
 ```text
-POS_System/
-│
-├── POS_System.sln
+POS-System/
 │
 ├── POS_System/
-│   ├── Forms
-│   ├── Database
-│   ├── Images
-│   ├── Properties
+│   ├── Database/
+│   │   ├── DatabaseHelper.cs
+│   │   └── DatabaseInitializer.cs
+│   │
+│   ├── Images/
+│   │   └── POS_Welcome.png
+│   │
+│   ├── FrmWelcome.cs
+│   ├── FrmDashboard.cs
+│   ├── FrmCategory.cs
+│   ├── FrmProduct.cs
+│   ├── FrmCustomer.cs
+│   ├── FrmBilling.cs
+│   ├── FrmSaleHistory.cs
+│   │
 │   ├── Program.cs
 │   ├── App.config
-│   └── POS_System.csproj
+│   ├── packages.config
+│   ├── POS_System.csproj
+│   └── POS_System.slnx
 │
 ├── Screenshots/
-├── PPT/
-└── Documentation/
+│   ├── Welcome/
+│   ├── Dashboard/
+│   ├── Category Management/
+│   ├── Product Management/
+│   ├── Customer Management/
+│   ├── Billing/
+│   └── Sales History/
+│
+├── UX Design/
+│   ├── UX Design.docx
+│   └── UX Design.pdf
+│
+├── .gitattributes
+└── README.md
 ```
 ## 🖥️ User Interface
 
@@ -123,21 +146,6 @@ The interface uses consistent buttons, readable labels, appropriate spacing, and
 ## 📸 Screenshots
 
 Screenshots of the system are available in the Screenshots folder.
-
-## 📋 Optional Features
-
-The following features are not currently included:
-
-- Login authentication
-- Receipt preview
-- Bill printing
-- Discount calculation
-- Tax calculation
-- Low-stock alert
-- Dashboard statistics
-- Dark mode
-- Product image support
-- Advanced search filters
 
 ## 🎯 Purpose
 
